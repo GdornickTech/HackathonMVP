@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" preserveAspectRatio="none" fill="none">
+  <path d="M0 120 Q300 40 600 100 T1200 80 V200 H0Z" fill="url(#wv)" fill-opacity="0.35"/>
+  <defs>
+    <linearGradient id="wv" x1="0" y1="0" x2="1200" y2="200">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#F0ABFC"/>
+    </linearGradient>
+  </defs>
+</svg>
